@@ -7,6 +7,6 @@ JamayaOS is a custom-built Linux distribution designed for users who want a mini
 - Custom shell environment using **JamayaSH**.
 - Lightweight core system.
 - Simple custom commands
-- Built to run in **Termux** or any compatible Linux environment.
+- Built to run in **Termux**.
 
 This Wiki provides documentation on installation, usage, and more.
