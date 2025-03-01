@@ -1,4 +1,4 @@
-# Installation Guide
+
 This guide will help you to install JamayaOS correctly
 
 ## Step 1: Install termux
